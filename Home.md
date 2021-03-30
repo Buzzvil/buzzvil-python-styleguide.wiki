@@ -1,0 +1,1 @@
+[Buzzvil](https://www.buzzvil.com) 의 Python 프로젝트에서 공유되는 flake8, black, mypy의 configuration file들과 flake8의 plugin 모음.
